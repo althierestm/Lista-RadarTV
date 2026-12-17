@@ -4,1480 +4,1360 @@
     <display-name>Radar TV</display-name>
     <icon src="https://raw.githubusercontent.com/althierestm/Radartvplayer/refs/heads/main/logo%20png%20RadarTV.png"/>
   </channel>
-  <programme start="20261215000000 -0300" stop="20261215004500 -0300" channel="RadarTV">
+  <programme start="20261216000000 -0300" stop="20261216020000 -0300" channel="RadarTV">
     <title lang="pt">Igreja no Ar</title>
     <desc lang="pt">Momento de fé e reflexão.</desc>
   </programme>
-  <programme start="20261215004500 -0300" stop="20261215021500 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261215021500 -0300" stop="20261215031500 -0300" channel="RadarTV">
+  <programme start="20261216020000 -0300" stop="20261216040000 -0300" channel="RadarTV">
     <title lang="pt">Sessão Madrugada</title>
     <desc lang="pt">Filmes clássicos e produções independentes.</desc>
   </programme>
-  <programme start="20261215031500 -0300" stop="20261215040000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261215040000 -0300" stop="20261215044500 -0300" channel="RadarTV">
+  <programme start="20261216040000 -0300" stop="20261216050000 -0300" channel="RadarTV">
     <title lang="pt">Sessão Madrugada</title>
     <desc lang="pt">Filmes clássicos e produções independentes.</desc>
   </programme>
-  <programme start="20261215044500 -0300" stop="20261215061500 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
+  <programme start="20261216050000 -0300" stop="20261216060000 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
   </programme>
-  <programme start="20261215061500 -0300" stop="20261215074500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Rural</title>
-    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
-  </programme>
-  <programme start="20261215074500 -0300" stop="20261215083000 -0300" channel="RadarTV">
+  <programme start="20261216060000 -0300" stop="20261216073000 -0300" channel="RadarTV">
     <title lang="pt">Desenhos Animados</title>
     <desc lang="pt">Os melhores desenhos para a criançada.</desc>
   </programme>
-  <programme start="20261215083000 -0300" stop="20261215093000 -0300" channel="RadarTV">
-    <title lang="pt">Bom Dia Região</title>
-    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
-  </programme>
-  <programme start="20261215093000 -0300" stop="20261215100000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Rural</title>
-    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
-  </programme>
-  <programme start="20261215100000 -0300" stop="20261215103000 -0300" channel="RadarTV">
-    <title lang="pt">Manhã Show</title>
-    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
-  </programme>
-  <programme start="20261215103000 -0300" stop="20261215111500 -0300" channel="RadarTV">
-    <title lang="pt">Bom Dia Região</title>
-    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
-  </programme>
-  <programme start="20261215111500 -0300" stop="20261215131500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esporte Regional</title>
-    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
-  </programme>
-  <programme start="20261215131500 -0300" stop="20261215140000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esporte Regional</title>
-    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
-  </programme>
-  <programme start="20261215140000 -0300" stop="20261215143000 -0300" channel="RadarTV">
-    <title lang="pt">Cinema na Tarde</title>
-    <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
-  </programme>
-  <programme start="20261215143000 -0300" stop="20261215160000 -0300" channel="RadarTV">
-    <title lang="pt">Novela da Tarde</title>
-    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
-  </programme>
-  <programme start="20261215160000 -0300" stop="20261215170000 -0300" channel="RadarTV">
-    <title lang="pt">Cinema na Tarde</title>
-    <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
-  </programme>
-  <programme start="20261215170000 -0300" stop="20261215180000 -0300" channel="RadarTV">
-    <title lang="pt">Cinema na Tarde</title>
-    <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
-  </programme>
-  <programme start="20261215180000 -0300" stop="20261215193000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
-  </programme>
-  <programme start="20261215193000 -0300" stop="20261215210000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 2ª Edição</title>
-    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
-  </programme>
-  <programme start="20261215210000 -0300" stop="20261215213000 -0300" channel="RadarTV">
-    <title lang="pt">Super Tela</title>
-    <desc lang="pt">Os melhores filmes em alta definição.</desc>
-  </programme>
-  <programme start="20261215213000 -0300" stop="20261215223000 -0300" channel="RadarTV">
-    <title lang="pt">Novela das Oito</title>
-    <desc lang="pt">A trama que prende a sua atenção.</desc>
-  </programme>
-  <programme start="20261215223000 -0300" stop="20261215233000 -0300" channel="RadarTV">
-    <title lang="pt">Super Tela</title>
-    <desc lang="pt">Os melhores filmes em alta definição.</desc>
-  </programme>
-  <programme start="20261215233000 -0300" stop="20261216003000 -0300" channel="RadarTV">
-    <title lang="pt">Super Tela</title>
-    <desc lang="pt">Os melhores filmes em alta definição.</desc>
-  </programme>
-  <programme start="20261216003000 -0300" stop="20261216011500 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261216011500 -0300" stop="20261216021500 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261216021500 -0300" stop="20261216041500 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261216041500 -0300" stop="20261216050000 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261216050000 -0300" stop="20261216070000 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261216070000 -0300" stop="20261216080000 -0300" channel="RadarTV">
-    <title lang="pt">Manhã Show</title>
-    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
-  </programme>
-  <programme start="20261216080000 -0300" stop="20261216084500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Rural</title>
-    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
-  </programme>
-  <programme start="20261216084500 -0300" stop="20261216093000 -0300" channel="RadarTV">
-    <title lang="pt">Bom Dia Região</title>
-    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
-  </programme>
-  <programme start="20261216093000 -0300" stop="20261216103000 -0300" channel="RadarTV">
+  <programme start="20261216073000 -0300" stop="20261216083000 -0300" channel="RadarTV">
     <title lang="pt">Desenhos Animados</title>
     <desc lang="pt">Os melhores desenhos para a criançada.</desc>
   </programme>
-  <programme start="20261216103000 -0300" stop="20261216123000 -0300" channel="RadarTV">
-    <title lang="pt">Manhã Show</title>
-    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
+  <programme start="20261216083000 -0300" stop="20261216100000 -0300" channel="RadarTV">
+    <title lang="pt">Desenhos Animados</title>
+    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
   </programme>
-  <programme start="20261216123000 -0300" stop="20261216143000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 1ª Edição</title>
-    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
+  <programme start="20261216100000 -0300" stop="20261216110000 -0300" channel="RadarTV">
+    <title lang="pt">Bom Dia Região</title>
+    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
   </programme>
-  <programme start="20261216143000 -0300" stop="20261216151500 -0300" channel="RadarTV">
-    <title lang="pt">Cinema na Tarde</title>
-    <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
+  <programme start="20261216110000 -0300" stop="20261216114500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esporte Regional</title>
+    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
   </programme>
-  <programme start="20261216151500 -0300" stop="20261216171500 -0300" channel="RadarTV">
-    <title lang="pt">Novela da Tarde</title>
-    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
+  <programme start="20261216114500 -0300" stop="20261216121500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esporte Regional</title>
+    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
   </programme>
-  <programme start="20261216171500 -0300" stop="20261216181500 -0300" channel="RadarTV">
+  <programme start="20261216121500 -0300" stop="20261216124500 -0300" channel="RadarTV">
+    <title lang="pt">Debate Aberto</title>
+    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
+  </programme>
+  <programme start="20261216124500 -0300" stop="20261216134500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esporte Regional</title>
+    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
+  </programme>
+  <programme start="20261216134500 -0300" stop="20261216154500 -0300" channel="RadarTV">
+    <title lang="pt">Debate Aberto</title>
+    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
+  </programme>
+  <programme start="20261216154500 -0300" stop="20261216161500 -0300" channel="RadarTV">
     <title lang="pt">Tarde Total</title>
     <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
   </programme>
-  <programme start="20261216181500 -0300" stop="20261216201500 -0300" channel="RadarTV">
-    <title lang="pt">Novela das Oito</title>
-    <desc lang="pt">A trama que prende a sua atenção.</desc>
+  <programme start="20261216161500 -0300" stop="20261216171500 -0300" channel="RadarTV">
+    <title lang="pt">Cinema na Tarde</title>
+    <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
   </programme>
-  <programme start="20261216201500 -0300" stop="20261216221500 -0300" channel="RadarTV">
-    <title lang="pt">Novela das Oito</title>
-    <desc lang="pt">A trama que prende a sua atenção.</desc>
+  <programme start="20261216171500 -0300" stop="20261216174500 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
   </programme>
-  <programme start="20261216221500 -0300" stop="20261216231500 -0300" channel="RadarTV">
+  <programme start="20261216174500 -0300" stop="20261216194500 -0300" channel="RadarTV">
+    <title lang="pt">Novela da Tarde</title>
+    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
+  </programme>
+  <programme start="20261216194500 -0300" stop="20261216201500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esportes</title>
+    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  </programme>
+  <programme start="20261216201500 -0300" stop="20261216210000 -0300" channel="RadarTV">
     <title lang="pt">Radar Notícias 2ª Edição</title>
     <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
+  </programme>
+  <programme start="20261216210000 -0300" stop="20261216223000 -0300" channel="RadarTV">
+    <title lang="pt">Super Tela</title>
+    <desc lang="pt">Os melhores filmes em alta definição.</desc>
+  </programme>
+  <programme start="20261216223000 -0300" stop="20261216231500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esportes</title>
+    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
   </programme>
   <programme start="20261216231500 -0300" stop="20261217000000 -0300" channel="RadarTV">
-    <title lang="pt">Novela das Oito</title>
-    <desc lang="pt">A trama que prende a sua atenção.</desc>
-  </programme>
-  <programme start="20261217000000 -0300" stop="20261217020000 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261217020000 -0300" stop="20261217030000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261217030000 -0300" stop="20261217033000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261217033000 -0300" stop="20261217041500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261217041500 -0300" stop="20261217051500 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261217051500 -0300" stop="20261217071500 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261217071500 -0300" stop="20261217080000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Rural</title>
-    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
-  </programme>
-  <programme start="20261217080000 -0300" stop="20261217084500 -0300" channel="RadarTV">
-    <title lang="pt">Bom Dia Região</title>
-    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
-  </programme>
-  <programme start="20261217084500 -0300" stop="20261217104500 -0300" channel="RadarTV">
-    <title lang="pt">Manhã Show</title>
-    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
-  </programme>
-  <programme start="20261217104500 -0300" stop="20261217111500 -0300" channel="RadarTV">
-    <title lang="pt">Manhã Show</title>
-    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
-  </programme>
-  <programme start="20261217111500 -0300" stop="20261217114500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 1ª Edição</title>
-    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
-  </programme>
-  <programme start="20261217114500 -0300" stop="20261217131500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esporte Regional</title>
-    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
-  </programme>
-  <programme start="20261217131500 -0300" stop="20261217151500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esporte Regional</title>
-    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
-  </programme>
-  <programme start="20261217151500 -0300" stop="20261217164500 -0300" channel="RadarTV">
-    <title lang="pt">Novela da Tarde</title>
-    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
-  </programme>
-  <programme start="20261217164500 -0300" stop="20261217174500 -0300" channel="RadarTV">
-    <title lang="pt">Novela da Tarde</title>
-    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
-  </programme>
-  <programme start="20261217174500 -0300" stop="20261217181500 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261217181500 -0300" stop="20261217191500 -0300" channel="RadarTV">
     <title lang="pt">Super Tela</title>
     <desc lang="pt">Os melhores filmes em alta definição.</desc>
   </programme>
-  <programme start="20261217191500 -0300" stop="20261217200000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
-  </programme>
-  <programme start="20261217200000 -0300" stop="20261217213000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
-  </programme>
-  <programme start="20261217213000 -0300" stop="20261217220000 -0300" channel="RadarTV">
-    <title lang="pt">Novela das Oito</title>
-    <desc lang="pt">A trama que prende a sua atenção.</desc>
-  </programme>
-  <programme start="20261217220000 -0300" stop="20261217230000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
-  </programme>
-  <programme start="20261217230000 -0300" stop="20261218010000 -0300" channel="RadarTV">
-    <title lang="pt">Novela das Oito</title>
-    <desc lang="pt">A trama que prende a sua atenção.</desc>
-  </programme>
-  <programme start="20261218010000 -0300" stop="20261218014500 -0300" channel="RadarTV">
+  <programme start="20261217000000 -0300" stop="20261217013000 -0300" channel="RadarTV">
     <title lang="pt">Radar Night</title>
     <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261217013000 -0300" stop="20261217030000 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261217030000 -0300" stop="20261217043000 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261217043000 -0300" stop="20261217060000 -0300" channel="RadarTV">
+    <title lang="pt">Igreja no Ar</title>
+    <desc lang="pt">Momento de fé e reflexão.</desc>
+  </programme>
+  <programme start="20261217060000 -0300" stop="20261217064500 -0300" channel="RadarTV">
+    <title lang="pt">Desenhos Animados</title>
+    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
+  </programme>
+  <programme start="20261217064500 -0300" stop="20261217081500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Rural</title>
+    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
+  </programme>
+  <programme start="20261217081500 -0300" stop="20261217084500 -0300" channel="RadarTV">
+    <title lang="pt">Bom Dia Região</title>
+    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
+  </programme>
+  <programme start="20261217084500 -0300" stop="20261217091500 -0300" channel="RadarTV">
+    <title lang="pt">Desenhos Animados</title>
+    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
+  </programme>
+  <programme start="20261217091500 -0300" stop="20261217100000 -0300" channel="RadarTV">
+    <title lang="pt">Manhã Show</title>
+    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
+  </programme>
+  <programme start="20261217100000 -0300" stop="20261217103000 -0300" channel="RadarTV">
+    <title lang="pt">Bom Dia Região</title>
+    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
+  </programme>
+  <programme start="20261217103000 -0300" stop="20261217113000 -0300" channel="RadarTV">
+    <title lang="pt">Desenhos Animados</title>
+    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
+  </programme>
+  <programme start="20261217113000 -0300" stop="20261217123000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 1ª Edição</title>
+    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
+  </programme>
+  <programme start="20261217123000 -0300" stop="20261217140000 -0300" channel="RadarTV">
+    <title lang="pt">Debate Aberto</title>
+    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
+  </programme>
+  <programme start="20261217140000 -0300" stop="20261217144500 -0300" channel="RadarTV">
+    <title lang="pt">Novela da Tarde</title>
+    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
+  </programme>
+  <programme start="20261217144500 -0300" stop="20261217153000 -0300" channel="RadarTV">
+    <title lang="pt">Novela da Tarde</title>
+    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
+  </programme>
+  <programme start="20261217153000 -0300" stop="20261217173000 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
+  </programme>
+  <programme start="20261217173000 -0300" stop="20261217190000 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
+  </programme>
+  <programme start="20261217190000 -0300" stop="20261217200000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 2ª Edição</title>
+    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
+  </programme>
+  <programme start="20261217200000 -0300" stop="20261217220000 -0300" channel="RadarTV">
+    <title lang="pt">Super Tela</title>
+    <desc lang="pt">Os melhores filmes em alta definição.</desc>
+  </programme>
+  <programme start="20261217220000 -0300" stop="20261217223000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esportes</title>
+    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  </programme>
+  <programme start="20261217223000 -0300" stop="20261217231500 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
+  </programme>
+  <programme start="20261217231500 -0300" stop="20261218001500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esportes</title>
+    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  </programme>
+  <programme start="20261218001500 -0300" stop="20261218014500 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
   </programme>
   <programme start="20261218014500 -0300" stop="20261218021500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261218021500 -0300" stop="20261218041500 -0300" channel="RadarTV">
     <title lang="pt">Igreja no Ar</title>
     <desc lang="pt">Momento de fé e reflexão.</desc>
   </programme>
-  <programme start="20261218041500 -0300" stop="20261218044500 -0300" channel="RadarTV">
+  <programme start="20261218021500 -0300" stop="20261218030000 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261218030000 -0300" stop="20261218034500 -0300" channel="RadarTV">
     <title lang="pt">Igreja no Ar</title>
     <desc lang="pt">Momento de fé e reflexão.</desc>
   </programme>
-  <programme start="20261218044500 -0300" stop="20261218061500 -0300" channel="RadarTV">
+  <programme start="20261218034500 -0300" stop="20261218044500 -0300" channel="RadarTV">
     <title lang="pt">Radar Night</title>
     <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
   </programme>
-  <programme start="20261218061500 -0300" stop="20261218064500 -0300" channel="RadarTV">
-    <title lang="pt">Desenhos Animados</title>
-    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
+  <programme start="20261218044500 -0300" stop="20261218051500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
   </programme>
-  <programme start="20261218064500 -0300" stop="20261218073000 -0300" channel="RadarTV">
-    <title lang="pt">Bom Dia Região</title>
-    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
+  <programme start="20261218051500 -0300" stop="20261218060000 -0300" channel="RadarTV">
+    <title lang="pt">Igreja no Ar</title>
+    <desc lang="pt">Momento de fé e reflexão.</desc>
   </programme>
-  <programme start="20261218073000 -0300" stop="20261218080000 -0300" channel="RadarTV">
-    <title lang="pt">Desenhos Animados</title>
-    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
-  </programme>
-  <programme start="20261218080000 -0300" stop="20261218100000 -0300" channel="RadarTV">
+  <programme start="20261218060000 -0300" stop="20261218063000 -0300" channel="RadarTV">
     <title lang="pt">Manhã Show</title>
     <desc lang="pt">Variedades, culinária e entretenimento.</desc>
   </programme>
-  <programme start="20261218100000 -0300" stop="20261218104500 -0300" channel="RadarTV">
+  <programme start="20261218063000 -0300" stop="20261218070000 -0300" channel="RadarTV">
     <title lang="pt">Manhã Show</title>
     <desc lang="pt">Variedades, culinária e entretenimento.</desc>
   </programme>
-  <programme start="20261218104500 -0300" stop="20261218114500 -0300" channel="RadarTV">
+  <programme start="20261218070000 -0300" stop="20261218073000 -0300" channel="RadarTV">
     <title lang="pt">Bom Dia Região</title>
     <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
   </programme>
-  <programme start="20261218114500 -0300" stop="20261218123000 -0300" channel="RadarTV">
-    <title lang="pt">Debate Aberto</title>
-    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
+  <programme start="20261218073000 -0300" stop="20261218090000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Rural</title>
+    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
   </programme>
-  <programme start="20261218123000 -0300" stop="20261218143000 -0300" channel="RadarTV">
+  <programme start="20261218090000 -0300" stop="20261218103000 -0300" channel="RadarTV">
+    <title lang="pt">Manhã Show</title>
+    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
+  </programme>
+  <programme start="20261218103000 -0300" stop="20261218123000 -0300" channel="RadarTV">
+    <title lang="pt">Bom Dia Região</title>
+    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
+  </programme>
+  <programme start="20261218123000 -0300" stop="20261218131500 -0300" channel="RadarTV">
     <title lang="pt">Radar Notícias 1ª Edição</title>
     <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
   </programme>
-  <programme start="20261218143000 -0300" stop="20261218151500 -0300" channel="RadarTV">
-    <title lang="pt">Novela da Tarde</title>
-    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
+  <programme start="20261218131500 -0300" stop="20261218134500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 1ª Edição</title>
+    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
   </programme>
-  <programme start="20261218151500 -0300" stop="20261218164500 -0300" channel="RadarTV">
-    <title lang="pt">Novela da Tarde</title>
-    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
+  <programme start="20261218134500 -0300" stop="20261218141500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 1ª Edição</title>
+    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
   </programme>
-  <programme start="20261218164500 -0300" stop="20261218174500 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261218174500 -0300" stop="20261218183000 -0300" channel="RadarTV">
+  <programme start="20261218141500 -0300" stop="20261218154500 -0300" channel="RadarTV">
     <title lang="pt">Cinema na Tarde</title>
     <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
   </programme>
-  <programme start="20261218183000 -0300" stop="20261218200000 -0300" channel="RadarTV">
+  <programme start="20261218154500 -0300" stop="20261218164500 -0300" channel="RadarTV">
+    <title lang="pt">Novela da Tarde</title>
+    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
+  </programme>
+  <programme start="20261218164500 -0300" stop="20261218184500 -0300" channel="RadarTV">
+    <title lang="pt">Novela da Tarde</title>
+    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
+  </programme>
+  <programme start="20261218184500 -0300" stop="20261218193000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esportes</title>
+    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  </programme>
+  <programme start="20261218193000 -0300" stop="20261218210000 -0300" channel="RadarTV">
     <title lang="pt">Novela das Oito</title>
     <desc lang="pt">A trama que prende a sua atenção.</desc>
-  </programme>
-  <programme start="20261218200000 -0300" stop="20261218210000 -0300" channel="RadarTV">
-    <title lang="pt">Super Tela</title>
-    <desc lang="pt">Os melhores filmes em alta definição.</desc>
   </programme>
   <programme start="20261218210000 -0300" stop="20261218214500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
-  </programme>
-  <programme start="20261218214500 -0300" stop="20261218223000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 2ª Edição</title>
-    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
-  </programme>
-  <programme start="20261218223000 -0300" stop="20261219000000 -0300" channel="RadarTV">
     <title lang="pt">Super Tela</title>
     <desc lang="pt">Os melhores filmes em alta definição.</desc>
   </programme>
-  <programme start="20261219000000 -0300" stop="20261219003000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261219003000 -0300" stop="20261219020000 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261219020000 -0300" stop="20261219040000 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261219040000 -0300" stop="20261219043000 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261219043000 -0300" stop="20261219060000 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261219060000 -0300" stop="20261219070000 -0300" channel="RadarTV">
-    <title lang="pt">Manhã Show</title>
-    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
-  </programme>
-  <programme start="20261219070000 -0300" stop="20261219073000 -0300" channel="RadarTV">
-    <title lang="pt">Desenhos Animados</title>
-    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
-  </programme>
-  <programme start="20261219073000 -0300" stop="20261219090000 -0300" channel="RadarTV">
-    <title lang="pt">Desenhos Animados</title>
-    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
-  </programme>
-  <programme start="20261219090000 -0300" stop="20261219103000 -0300" channel="RadarTV">
-    <title lang="pt">Manhã Show</title>
-    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
-  </programme>
-  <programme start="20261219103000 -0300" stop="20261219111500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Rural</title>
-    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
-  </programme>
-  <programme start="20261219111500 -0300" stop="20261219120000 -0300" channel="RadarTV">
-    <title lang="pt">Debate Aberto</title>
-    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
-  </programme>
-  <programme start="20261219120000 -0300" stop="20261219123000 -0300" channel="RadarTV">
-    <title lang="pt">Debate Aberto</title>
-    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
-  </programme>
-  <programme start="20261219123000 -0300" stop="20261219140000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esporte Regional</title>
-    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
-  </programme>
-  <programme start="20261219140000 -0300" stop="20261219160000 -0300" channel="RadarTV">
-    <title lang="pt">Novela da Tarde</title>
-    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
-  </programme>
-  <programme start="20261219160000 -0300" stop="20261219180000 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261219180000 -0300" stop="20261219200000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
-  </programme>
-  <programme start="20261219200000 -0300" stop="20261219210000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
-  </programme>
-  <programme start="20261219210000 -0300" stop="20261219230000 -0300" channel="RadarTV">
+  <programme start="20261218214500 -0300" stop="20261218224500 -0300" channel="RadarTV">
     <title lang="pt">Novela das Oito</title>
     <desc lang="pt">A trama que prende a sua atenção.</desc>
   </programme>
-  <programme start="20261219230000 -0300" stop="20261220003000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
-  </programme>
-  <programme start="20261220003000 -0300" stop="20261220020000 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261220020000 -0300" stop="20261220030000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261220030000 -0300" stop="20261220050000 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261220050000 -0300" stop="20261220053000 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261220053000 -0300" stop="20261220073000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261220073000 -0300" stop="20261220080000 -0300" channel="RadarTV">
-    <title lang="pt">Bom Dia Região</title>
-    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
-  </programme>
-  <programme start="20261220080000 -0300" stop="20261220093000 -0300" channel="RadarTV">
-    <title lang="pt">Desenhos Animados</title>
-    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
-  </programme>
-  <programme start="20261220093000 -0300" stop="20261220100000 -0300" channel="RadarTV">
-    <title lang="pt">Bom Dia Região</title>
-    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
-  </programme>
-  <programme start="20261220100000 -0300" stop="20261220103000 -0300" channel="RadarTV">
-    <title lang="pt">Bom Dia Região</title>
-    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
-  </programme>
-  <programme start="20261220103000 -0300" stop="20261220123000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Rural</title>
-    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
-  </programme>
-  <programme start="20261220123000 -0300" stop="20261220143000 -0300" channel="RadarTV">
-    <title lang="pt">Debate Aberto</title>
-    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
-  </programme>
-  <programme start="20261220143000 -0300" stop="20261220160000 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261220160000 -0300" stop="20261220173000 -0300" channel="RadarTV">
-    <title lang="pt">Cinema na Tarde</title>
-    <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
-  </programme>
-  <programme start="20261220173000 -0300" stop="20261220181500 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261220181500 -0300" stop="20261220190000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
-  </programme>
-  <programme start="20261220190000 -0300" stop="20261220203000 -0300" channel="RadarTV">
-    <title lang="pt">Novela das Oito</title>
-    <desc lang="pt">A trama que prende a sua atenção.</desc>
-  </programme>
-  <programme start="20261220203000 -0300" stop="20261220223000 -0300" channel="RadarTV">
+  <programme start="20261218224500 -0300" stop="20261218231500 -0300" channel="RadarTV">
     <title lang="pt">Radar Notícias 2ª Edição</title>
     <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
   </programme>
-  <programme start="20261220223000 -0300" stop="20261221000000 -0300" channel="RadarTV">
-    <title lang="pt">Novela das Oito</title>
-    <desc lang="pt">A trama que prende a sua atenção.</desc>
+  <programme start="20261218231500 -0300" stop="20261219004500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 2ª Edição</title>
+    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
   </programme>
-  <programme start="20261221000000 -0300" stop="20261221013000 -0300" channel="RadarTV">
+  <programme start="20261219004500 -0300" stop="20261219024500 -0300" channel="RadarTV">
     <title lang="pt">Radar Night</title>
     <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
   </programme>
-  <programme start="20261221013000 -0300" stop="20261221020000 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261221020000 -0300" stop="20261221023000 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261221023000 -0300" stop="20261221040000 -0300" channel="RadarTV">
+  <programme start="20261219024500 -0300" stop="20261219044500 -0300" channel="RadarTV">
     <title lang="pt">Sessão Madrugada</title>
     <desc lang="pt">Filmes clássicos e produções independentes.</desc>
   </programme>
-  <programme start="20261221040000 -0300" stop="20261221050000 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261221050000 -0300" stop="20261221053000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261221053000 -0300" stop="20261221070000 -0300" channel="RadarTV">
+  <programme start="20261219044500 -0300" stop="20261219051500 -0300" channel="RadarTV">
     <title lang="pt">Sessão Madrugada</title>
     <desc lang="pt">Filmes clássicos e produções independentes.</desc>
   </programme>
-  <programme start="20261221070000 -0300" stop="20261221080000 -0300" channel="RadarTV">
+  <programme start="20261219051500 -0300" stop="20261219054500 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261219054500 -0300" stop="20261219071500 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261219071500 -0300" stop="20261219080000 -0300" channel="RadarTV">
     <title lang="pt">Desenhos Animados</title>
     <desc lang="pt">Os melhores desenhos para a criançada.</desc>
   </programme>
-  <programme start="20261221080000 -0300" stop="20261221093000 -0300" channel="RadarTV">
+  <programme start="20261219080000 -0300" stop="20261219090000 -0300" channel="RadarTV">
     <title lang="pt">Bom Dia Região</title>
     <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
   </programme>
-  <programme start="20261221093000 -0300" stop="20261221103000 -0300" channel="RadarTV">
-    <title lang="pt">Bom Dia Região</title>
-    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
-  </programme>
-  <programme start="20261221103000 -0300" stop="20261221111500 -0300" channel="RadarTV">
+  <programme start="20261219090000 -0300" stop="20261219094500 -0300" channel="RadarTV">
     <title lang="pt">Manhã Show</title>
     <desc lang="pt">Variedades, culinária e entretenimento.</desc>
   </programme>
-  <programme start="20261221111500 -0300" stop="20261221120000 -0300" channel="RadarTV">
-    <title lang="pt">Debate Aberto</title>
-    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
+  <programme start="20261219094500 -0300" stop="20261219101500 -0300" channel="RadarTV">
+    <title lang="pt">Bom Dia Região</title>
+    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
   </programme>
-  <programme start="20261221120000 -0300" stop="20261221130000 -0300" channel="RadarTV">
+  <programme start="20261219101500 -0300" stop="20261219121500 -0300" channel="RadarTV">
+    <title lang="pt">Manhã Show</title>
+    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
+  </programme>
+  <programme start="20261219121500 -0300" stop="20261219124500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esporte Regional</title>
+    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
+  </programme>
+  <programme start="20261219124500 -0300" stop="20261219144500 -0300" channel="RadarTV">
     <title lang="pt">Radar Notícias 1ª Edição</title>
     <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
   </programme>
-  <programme start="20261221130000 -0300" stop="20261221133000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esporte Regional</title>
-    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
+  <programme start="20261219144500 -0300" stop="20261219151500 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
   </programme>
-  <programme start="20261221133000 -0300" stop="20261221141500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esporte Regional</title>
-    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
-  </programme>
-  <programme start="20261221141500 -0300" stop="20261221150000 -0300" channel="RadarTV">
-    <title lang="pt">Novela da Tarde</title>
-    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
-  </programme>
-  <programme start="20261221150000 -0300" stop="20261221154500 -0300" channel="RadarTV">
+  <programme start="20261219151500 -0300" stop="20261219164500 -0300" channel="RadarTV">
     <title lang="pt">Cinema na Tarde</title>
     <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
   </programme>
-  <programme start="20261221154500 -0300" stop="20261221161500 -0300" channel="RadarTV">
+  <programme start="20261219164500 -0300" stop="20261219173000 -0300" channel="RadarTV">
+    <title lang="pt">Cinema na Tarde</title>
+    <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
+  </programme>
+  <programme start="20261219173000 -0300" stop="20261219180000 -0300" channel="RadarTV">
     <title lang="pt">Tarde Total</title>
     <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
   </programme>
-  <programme start="20261221161500 -0300" stop="20261221164500 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261221164500 -0300" stop="20261221184500 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261221184500 -0300" stop="20261221194500 -0300" channel="RadarTV">
+  <programme start="20261219180000 -0300" stop="20261219190000 -0300" channel="RadarTV">
     <title lang="pt">Radar Notícias 2ª Edição</title>
     <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
   </programme>
-  <programme start="20261221194500 -0300" stop="20261221201500 -0300" channel="RadarTV">
-    <title lang="pt">Super Tela</title>
-    <desc lang="pt">Os melhores filmes em alta definição.</desc>
-  </programme>
-  <programme start="20261221201500 -0300" stop="20261221204500 -0300" channel="RadarTV">
+  <programme start="20261219190000 -0300" stop="20261219200000 -0300" channel="RadarTV">
     <title lang="pt">Radar Notícias 2ª Edição</title>
     <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
   </programme>
-  <programme start="20261221204500 -0300" stop="20261221221500 -0300" channel="RadarTV">
+  <programme start="20261219200000 -0300" stop="20261219203000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esportes</title>
+    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  </programme>
+  <programme start="20261219203000 -0300" stop="20261219223000 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
+  </programme>
+  <programme start="20261219223000 -0300" stop="20261219233000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 2ª Edição</title>
+    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
+  </programme>
+  <programme start="20261219233000 -0300" stop="20261220001500 -0300" channel="RadarTV">
     <title lang="pt">Super Tela</title>
     <desc lang="pt">Os melhores filmes em alta definição.</desc>
   </programme>
-  <programme start="20261221221500 -0300" stop="20261221231500 -0300" channel="RadarTV">
-    <title lang="pt">Novela das Oito</title>
-    <desc lang="pt">A trama que prende a sua atenção.</desc>
-  </programme>
-  <programme start="20261221231500 -0300" stop="20261222004500 -0300" channel="RadarTV">
-    <title lang="pt">Novela das Oito</title>
-    <desc lang="pt">A trama que prende a sua atenção.</desc>
-  </programme>
-  <programme start="20261222004500 -0300" stop="20261222024500 -0300" channel="RadarTV">
+  <programme start="20261220001500 -0300" stop="20261220021500 -0300" channel="RadarTV">
     <title lang="pt">Igreja no Ar</title>
     <desc lang="pt">Momento de fé e reflexão.</desc>
   </programme>
-  <programme start="20261222024500 -0300" stop="20261222034500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261222034500 -0300" stop="20261222043000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261222043000 -0300" stop="20261222060000 -0300" channel="RadarTV">
+  <programme start="20261220021500 -0300" stop="20261220034500 -0300" channel="RadarTV">
     <title lang="pt">Sessão Madrugada</title>
     <desc lang="pt">Filmes clássicos e produções independentes.</desc>
   </programme>
-  <programme start="20261222060000 -0300" stop="20261222070000 -0300" channel="RadarTV">
+  <programme start="20261220034500 -0300" stop="20261220054500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261220054500 -0300" stop="20261220071500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261220071500 -0300" stop="20261220081500 -0300" channel="RadarTV">
+    <title lang="pt">Manhã Show</title>
+    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
+  </programme>
+  <programme start="20261220081500 -0300" stop="20261220101500 -0300" channel="RadarTV">
+    <title lang="pt">Desenhos Animados</title>
+    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
+  </programme>
+  <programme start="20261220101500 -0300" stop="20261220121500 -0300" channel="RadarTV">
+    <title lang="pt">Manhã Show</title>
+    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
+  </programme>
+  <programme start="20261220121500 -0300" stop="20261220130000 -0300" channel="RadarTV">
+    <title lang="pt">Debate Aberto</title>
+    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
+  </programme>
+  <programme start="20261220130000 -0300" stop="20261220140000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 1ª Edição</title>
+    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
+  </programme>
+  <programme start="20261220140000 -0300" stop="20261220144500 -0300" channel="RadarTV">
+    <title lang="pt">Novela da Tarde</title>
+    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
+  </programme>
+  <programme start="20261220144500 -0300" stop="20261220153000 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
+  </programme>
+  <programme start="20261220153000 -0300" stop="20261220163000 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
+  </programme>
+  <programme start="20261220163000 -0300" stop="20261220183000 -0300" channel="RadarTV">
+    <title lang="pt">Novela da Tarde</title>
+    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
+  </programme>
+  <programme start="20261220183000 -0300" stop="20261220190000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 2ª Edição</title>
+    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
+  </programme>
+  <programme start="20261220190000 -0300" stop="20261220210000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esportes</title>
+    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  </programme>
+  <programme start="20261220210000 -0300" stop="20261220214500 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
+  </programme>
+  <programme start="20261220214500 -0300" stop="20261220223000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esportes</title>
+    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  </programme>
+  <programme start="20261220223000 -0300" stop="20261220233000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 2ª Edição</title>
+    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
+  </programme>
+  <programme start="20261220233000 -0300" stop="20261221013000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 2ª Edição</title>
+    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
+  </programme>
+  <programme start="20261221013000 -0300" stop="20261221023000 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261221023000 -0300" stop="20261221031500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261221031500 -0300" stop="20261221040000 -0300" channel="RadarTV">
+    <title lang="pt">Igreja no Ar</title>
+    <desc lang="pt">Momento de fé e reflexão.</desc>
+  </programme>
+  <programme start="20261221040000 -0300" stop="20261221043000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261221043000 -0300" stop="20261221053000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261221053000 -0300" stop="20261221061500 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261221061500 -0300" stop="20261221064500 -0300" channel="RadarTV">
+    <title lang="pt">Manhã Show</title>
+    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
+  </programme>
+  <programme start="20261221064500 -0300" stop="20261221084500 -0300" channel="RadarTV">
+    <title lang="pt">Bom Dia Região</title>
+    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
+  </programme>
+  <programme start="20261221084500 -0300" stop="20261221091500 -0300" channel="RadarTV">
+    <title lang="pt">Desenhos Animados</title>
+    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
+  </programme>
+  <programme start="20261221091500 -0300" stop="20261221100000 -0300" channel="RadarTV">
     <title lang="pt">Radar Rural</title>
     <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
   </programme>
-  <programme start="20261222070000 -0300" stop="20261222080000 -0300" channel="RadarTV">
-    <title lang="pt">Manhã Show</title>
-    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
+  <programme start="20261221100000 -0300" stop="20261221120000 -0300" channel="RadarTV">
+    <title lang="pt">Desenhos Animados</title>
+    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
   </programme>
-  <programme start="20261222080000 -0300" stop="20261222084500 -0300" channel="RadarTV">
-    <title lang="pt">Manhã Show</title>
-    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
+  <programme start="20261221120000 -0300" stop="20261221133000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esporte Regional</title>
+    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
+  </programme>
+  <programme start="20261221133000 -0300" stop="20261221150000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 1ª Edição</title>
+    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
+  </programme>
+  <programme start="20261221150000 -0300" stop="20261221170000 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
+  </programme>
+  <programme start="20261221170000 -0300" stop="20261221183000 -0300" channel="RadarTV">
+    <title lang="pt">Cinema na Tarde</title>
+    <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
+  </programme>
+  <programme start="20261221183000 -0300" stop="20261221193000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esportes</title>
+    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  </programme>
+  <programme start="20261221193000 -0300" stop="20261221213000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esportes</title>
+    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  </programme>
+  <programme start="20261221213000 -0300" stop="20261221220000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esportes</title>
+    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  </programme>
+  <programme start="20261221220000 -0300" stop="20261221224500 -0300" channel="RadarTV">
+    <title lang="pt">Super Tela</title>
+    <desc lang="pt">Os melhores filmes em alta definição.</desc>
+  </programme>
+  <programme start="20261221224500 -0300" stop="20261221233000 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
+  </programme>
+  <programme start="20261221233000 -0300" stop="20261222013000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 2ª Edição</title>
+    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
+  </programme>
+  <programme start="20261222013000 -0300" stop="20261222033000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261222033000 -0300" stop="20261222043000 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261222043000 -0300" stop="20261222051500 -0300" channel="RadarTV">
+    <title lang="pt">Igreja no Ar</title>
+    <desc lang="pt">Momento de fé e reflexão.</desc>
+  </programme>
+  <programme start="20261222051500 -0300" stop="20261222061500 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261222061500 -0300" stop="20261222064500 -0300" channel="RadarTV">
+    <title lang="pt">Bom Dia Região</title>
+    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
+  </programme>
+  <programme start="20261222064500 -0300" stop="20261222084500 -0300" channel="RadarTV">
+    <title lang="pt">Desenhos Animados</title>
+    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
   </programme>
   <programme start="20261222084500 -0300" stop="20261222091500 -0300" channel="RadarTV">
     <title lang="pt">Radar Rural</title>
     <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
   </programme>
   <programme start="20261222091500 -0300" stop="20261222100000 -0300" channel="RadarTV">
-    <title lang="pt">Desenhos Animados</title>
-    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
-  </programme>
-  <programme start="20261222100000 -0300" stop="20261222110000 -0300" channel="RadarTV">
-    <title lang="pt">Desenhos Animados</title>
-    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
-  </programme>
-  <programme start="20261222110000 -0300" stop="20261222113000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esporte Regional</title>
-    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
-  </programme>
-  <programme start="20261222113000 -0300" stop="20261222120000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 1ª Edição</title>
-    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
-  </programme>
-  <programme start="20261222120000 -0300" stop="20261222130000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 1ª Edição</title>
-    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
-  </programme>
-  <programme start="20261222130000 -0300" stop="20261222134500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esporte Regional</title>
-    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
-  </programme>
-  <programme start="20261222134500 -0300" stop="20261222141500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 1ª Edição</title>
-    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
-  </programme>
-  <programme start="20261222141500 -0300" stop="20261222161500 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261222161500 -0300" stop="20261222181500 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261222181500 -0300" stop="20261222184500 -0300" channel="RadarTV">
-    <title lang="pt">Novela das Oito</title>
-    <desc lang="pt">A trama que prende a sua atenção.</desc>
-  </programme>
-  <programme start="20261222184500 -0300" stop="20261222191500 -0300" channel="RadarTV">
-    <title lang="pt">Super Tela</title>
-    <desc lang="pt">Os melhores filmes em alta definição.</desc>
-  </programme>
-  <programme start="20261222191500 -0300" stop="20261222200000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
-  </programme>
-  <programme start="20261222200000 -0300" stop="20261222204500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 2ª Edição</title>
-    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
-  </programme>
-  <programme start="20261222204500 -0300" stop="20261222213000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 2ª Edição</title>
-    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
-  </programme>
-  <programme start="20261222213000 -0300" stop="20261222223000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
-  </programme>
-  <programme start="20261222223000 -0300" stop="20261222233000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 2ª Edição</title>
-    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
-  </programme>
-  <programme start="20261222233000 -0300" stop="20261223003000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 2ª Edição</title>
-    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
-  </programme>
-  <programme start="20261223003000 -0300" stop="20261223010000 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261223010000 -0300" stop="20261223013000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261223013000 -0300" stop="20261223021500 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261223021500 -0300" stop="20261223034500 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261223034500 -0300" stop="20261223054500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261223054500 -0300" stop="20261223064500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261223064500 -0300" stop="20261223074500 -0300" channel="RadarTV">
-    <title lang="pt">Bom Dia Região</title>
-    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
-  </programme>
-  <programme start="20261223074500 -0300" stop="20261223083000 -0300" channel="RadarTV">
     <title lang="pt">Manhã Show</title>
     <desc lang="pt">Variedades, culinária e entretenimento.</desc>
   </programme>
-  <programme start="20261223083000 -0300" stop="20261223090000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Rural</title>
-    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
+  <programme start="20261222100000 -0300" stop="20261222104500 -0300" channel="RadarTV">
+    <title lang="pt">Desenhos Animados</title>
+    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
   </programme>
-  <programme start="20261223090000 -0300" stop="20261223110000 -0300" channel="RadarTV">
+  <programme start="20261222104500 -0300" stop="20261222114500 -0300" channel="RadarTV">
     <title lang="pt">Bom Dia Região</title>
     <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
   </programme>
-  <programme start="20261223110000 -0300" stop="20261223113000 -0300" channel="RadarTV">
+  <programme start="20261222114500 -0300" stop="20261222123000 -0300" channel="RadarTV">
+    <title lang="pt">Debate Aberto</title>
+    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
+  </programme>
+  <programme start="20261222123000 -0300" stop="20261222133000 -0300" channel="RadarTV">
     <title lang="pt">Radar Esporte Regional</title>
     <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
   </programme>
-  <programme start="20261223113000 -0300" stop="20261223133000 -0300" channel="RadarTV">
+  <programme start="20261222133000 -0300" stop="20261222143000 -0300" channel="RadarTV">
     <title lang="pt">Debate Aberto</title>
     <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
   </programme>
-  <programme start="20261223133000 -0300" stop="20261223141500 -0300" channel="RadarTV">
-    <title lang="pt">Debate Aberto</title>
-    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
-  </programme>
-  <programme start="20261223141500 -0300" stop="20261223161500 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261223161500 -0300" stop="20261223164500 -0300" channel="RadarTV">
+  <programme start="20261222143000 -0300" stop="20261222153000 -0300" channel="RadarTV">
     <title lang="pt">Novela da Tarde</title>
     <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
   </programme>
-  <programme start="20261223164500 -0300" stop="20261223181500 -0300" channel="RadarTV">
+  <programme start="20261222153000 -0300" stop="20261222173000 -0300" channel="RadarTV">
     <title lang="pt">Tarde Total</title>
     <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
   </programme>
-  <programme start="20261223181500 -0300" stop="20261223190000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 2ª Edição</title>
-    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
-  </programme>
-  <programme start="20261223190000 -0300" stop="20261223193000 -0300" channel="RadarTV">
-    <title lang="pt">Novela das Oito</title>
-    <desc lang="pt">A trama que prende a sua atenção.</desc>
-  </programme>
-  <programme start="20261223193000 -0300" stop="20261223203000 -0300" channel="RadarTV">
-    <title lang="pt">Novela das Oito</title>
-    <desc lang="pt">A trama que prende a sua atenção.</desc>
-  </programme>
-  <programme start="20261223203000 -0300" stop="20261223223000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 2ª Edição</title>
-    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
-  </programme>
-  <programme start="20261223223000 -0300" stop="20261223233000 -0300" channel="RadarTV">
-    <title lang="pt">Novela das Oito</title>
-    <desc lang="pt">A trama que prende a sua atenção.</desc>
-  </programme>
-  <programme start="20261223233000 -0300" stop="20261224000000 -0300" channel="RadarTV">
-    <title lang="pt">Novela das Oito</title>
-    <desc lang="pt">A trama que prende a sua atenção.</desc>
-  </programme>
-  <programme start="20261224000000 -0300" stop="20261224010000 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261224010000 -0300" stop="20261224023000 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261224023000 -0300" stop="20261224043000 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261224043000 -0300" stop="20261224050000 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261224050000 -0300" stop="20261224053000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261224053000 -0300" stop="20261224073000 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261224073000 -0300" stop="20261224083000 -0300" channel="RadarTV">
-    <title lang="pt">Manhã Show</title>
-    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
-  </programme>
-  <programme start="20261224083000 -0300" stop="20261224103000 -0300" channel="RadarTV">
-    <title lang="pt">Desenhos Animados</title>
-    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
-  </programme>
-  <programme start="20261224103000 -0300" stop="20261224111500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Rural</title>
-    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
-  </programme>
-  <programme start="20261224111500 -0300" stop="20261224120000 -0300" channel="RadarTV">
-    <title lang="pt">Debate Aberto</title>
-    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
-  </programme>
-  <programme start="20261224120000 -0300" stop="20261224123000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 1ª Edição</title>
-    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
-  </programme>
-  <programme start="20261224123000 -0300" stop="20261224143000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 1ª Edição</title>
-    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
-  </programme>
-  <programme start="20261224143000 -0300" stop="20261224153000 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261224153000 -0300" stop="20261224161500 -0300" channel="RadarTV">
+  <programme start="20261222173000 -0300" stop="20261222190000 -0300" channel="RadarTV">
     <title lang="pt">Cinema na Tarde</title>
     <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
   </programme>
-  <programme start="20261224161500 -0300" stop="20261224181500 -0300" channel="RadarTV">
+  <programme start="20261222190000 -0300" stop="20261222194500 -0300" channel="RadarTV">
+    <title lang="pt">Super Tela</title>
+    <desc lang="pt">Os melhores filmes em alta definição.</desc>
+  </programme>
+  <programme start="20261222194500 -0300" stop="20261222214500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 2ª Edição</title>
+    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
+  </programme>
+  <programme start="20261222214500 -0300" stop="20261222224500 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
+  </programme>
+  <programme start="20261222224500 -0300" stop="20261223001500 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
+  </programme>
+  <programme start="20261223001500 -0300" stop="20261223021500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261223021500 -0300" stop="20261223041500 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261223041500 -0300" stop="20261223044500 -0300" channel="RadarTV">
+    <title lang="pt">Igreja no Ar</title>
+    <desc lang="pt">Momento de fé e reflexão.</desc>
+  </programme>
+  <programme start="20261223044500 -0300" stop="20261223053000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261223053000 -0300" stop="20261223061500 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261223061500 -0300" stop="20261223074500 -0300" channel="RadarTV">
+    <title lang="pt">Desenhos Animados</title>
+    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
+  </programme>
+  <programme start="20261223074500 -0300" stop="20261223094500 -0300" channel="RadarTV">
+    <title lang="pt">Desenhos Animados</title>
+    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
+  </programme>
+  <programme start="20261223094500 -0300" stop="20261223103000 -0300" channel="RadarTV">
+    <title lang="pt">Desenhos Animados</title>
+    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
+  </programme>
+  <programme start="20261223103000 -0300" stop="20261223120000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Rural</title>
+    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
+  </programme>
+  <programme start="20261223120000 -0300" stop="20261223123000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 1ª Edição</title>
+    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
+  </programme>
+  <programme start="20261223123000 -0300" stop="20261223130000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esporte Regional</title>
+    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
+  </programme>
+  <programme start="20261223130000 -0300" stop="20261223150000 -0300" channel="RadarTV">
+    <title lang="pt">Debate Aberto</title>
+    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
+  </programme>
+  <programme start="20261223150000 -0300" stop="20261223160000 -0300" channel="RadarTV">
+    <title lang="pt">Cinema na Tarde</title>
+    <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
+  </programme>
+  <programme start="20261223160000 -0300" stop="20261223180000 -0300" channel="RadarTV">
     <title lang="pt">Tarde Total</title>
     <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
+  </programme>
+  <programme start="20261223180000 -0300" stop="20261223184500 -0300" channel="RadarTV">
+    <title lang="pt">Super Tela</title>
+    <desc lang="pt">Os melhores filmes em alta definição.</desc>
+  </programme>
+  <programme start="20261223184500 -0300" stop="20261223204500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esportes</title>
+    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  </programme>
+  <programme start="20261223204500 -0300" stop="20261223213000 -0300" channel="RadarTV">
+    <title lang="pt">Super Tela</title>
+    <desc lang="pt">Os melhores filmes em alta definição.</desc>
+  </programme>
+  <programme start="20261223213000 -0300" stop="20261223220000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esportes</title>
+    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  </programme>
+  <programme start="20261223220000 -0300" stop="20261224000000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 2ª Edição</title>
+    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
+  </programme>
+  <programme start="20261224000000 -0300" stop="20261224004500 -0300" channel="RadarTV">
+    <title lang="pt">Igreja no Ar</title>
+    <desc lang="pt">Momento de fé e reflexão.</desc>
+  </programme>
+  <programme start="20261224004500 -0300" stop="20261224021500 -0300" channel="RadarTV">
+    <title lang="pt">Igreja no Ar</title>
+    <desc lang="pt">Momento de fé e reflexão.</desc>
+  </programme>
+  <programme start="20261224021500 -0300" stop="20261224034500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261224034500 -0300" stop="20261224051500 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261224051500 -0300" stop="20261224060000 -0300" channel="RadarTV">
+    <title lang="pt">Igreja no Ar</title>
+    <desc lang="pt">Momento de fé e reflexão.</desc>
+  </programme>
+  <programme start="20261224060000 -0300" stop="20261224063000 -0300" channel="RadarTV">
+    <title lang="pt">Bom Dia Região</title>
+    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
+  </programme>
+  <programme start="20261224063000 -0300" stop="20261224071500 -0300" channel="RadarTV">
+    <title lang="pt">Desenhos Animados</title>
+    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
+  </programme>
+  <programme start="20261224071500 -0300" stop="20261224091500 -0300" channel="RadarTV">
+    <title lang="pt">Manhã Show</title>
+    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
+  </programme>
+  <programme start="20261224091500 -0300" stop="20261224094500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Rural</title>
+    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
+  </programme>
+  <programme start="20261224094500 -0300" stop="20261224114500 -0300" channel="RadarTV">
+    <title lang="pt">Bom Dia Região</title>
+    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
+  </programme>
+  <programme start="20261224114500 -0300" stop="20261224124500 -0300" channel="RadarTV">
+    <title lang="pt">Debate Aberto</title>
+    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
+  </programme>
+  <programme start="20261224124500 -0300" stop="20261224144500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 1ª Edição</title>
+    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
+  </programme>
+  <programme start="20261224144500 -0300" stop="20261224164500 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
+  </programme>
+  <programme start="20261224164500 -0300" stop="20261224173000 -0300" channel="RadarTV">
+    <title lang="pt">Cinema na Tarde</title>
+    <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
+  </programme>
+  <programme start="20261224173000 -0300" stop="20261224181500 -0300" channel="RadarTV">
+    <title lang="pt">Novela da Tarde</title>
+    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
   </programme>
   <programme start="20261224181500 -0300" stop="20261224194500 -0300" channel="RadarTV">
-    <title lang="pt">Super Tela</title>
-    <desc lang="pt">Os melhores filmes em alta definição.</desc>
-  </programme>
-  <programme start="20261224194500 -0300" stop="20261224204500 -0300" channel="RadarTV">
     <title lang="pt">Radar Notícias 2ª Edição</title>
     <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
   </programme>
-  <programme start="20261224204500 -0300" stop="20261224221500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
-  </programme>
-  <programme start="20261224221500 -0300" stop="20261224234500 -0300" channel="RadarTV">
+  <programme start="20261224194500 -0300" stop="20261224201500 -0300" channel="RadarTV">
     <title lang="pt">Super Tela</title>
     <desc lang="pt">Os melhores filmes em alta definição.</desc>
   </programme>
-  <programme start="20261224234500 -0300" stop="20261225003000 -0300" channel="RadarTV">
+  <programme start="20261224201500 -0300" stop="20261224210000 -0300" channel="RadarTV">
+    <title lang="pt">Super Tela</title>
+    <desc lang="pt">Os melhores filmes em alta definição.</desc>
+  </programme>
+  <programme start="20261224210000 -0300" stop="20261224213000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 2ª Edição</title>
+    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
+  </programme>
+  <programme start="20261224213000 -0300" stop="20261224223000 -0300" channel="RadarTV">
+    <title lang="pt">Super Tela</title>
+    <desc lang="pt">Os melhores filmes em alta definição.</desc>
+  </programme>
+  <programme start="20261224223000 -0300" stop="20261224233000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 2ª Edição</title>
+    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
+  </programme>
+  <programme start="20261224233000 -0300" stop="20261225001500 -0300" channel="RadarTV">
     <title lang="pt">Radar Esportes</title>
     <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
   </programme>
-  <programme start="20261225003000 -0300" stop="20261225010000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261225010000 -0300" stop="20261225014500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261225014500 -0300" stop="20261225023000 -0300" channel="RadarTV">
+  <programme start="20261225001500 -0300" stop="20261225021500 -0300" channel="RadarTV">
     <title lang="pt">Igreja no Ar</title>
     <desc lang="pt">Momento de fé e reflexão.</desc>
   </programme>
-  <programme start="20261225023000 -0300" stop="20261225040000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261225040000 -0300" stop="20261225060000 -0300" channel="RadarTV">
+  <programme start="20261225021500 -0300" stop="20261225024500 -0300" channel="RadarTV">
     <title lang="pt">Sessão Madrugada</title>
     <desc lang="pt">Filmes clássicos e produções independentes.</desc>
   </programme>
-  <programme start="20261225060000 -0300" stop="20261225064500 -0300" channel="RadarTV">
-    <title lang="pt">Bom Dia Região</title>
-    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
+  <programme start="20261225024500 -0300" stop="20261225034500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
   </programme>
-  <programme start="20261225064500 -0300" stop="20261225081500 -0300" channel="RadarTV">
+  <programme start="20261225034500 -0300" stop="20261225054500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261225054500 -0300" stop="20261225074500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261225074500 -0300" stop="20261225091500 -0300" channel="RadarTV">
     <title lang="pt">Manhã Show</title>
     <desc lang="pt">Variedades, culinária e entretenimento.</desc>
   </programme>
-  <programme start="20261225081500 -0300" stop="20261225084500 -0300" channel="RadarTV">
+  <programme start="20261225091500 -0300" stop="20261225100000 -0300" channel="RadarTV">
     <title lang="pt">Bom Dia Região</title>
     <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
   </programme>
-  <programme start="20261225084500 -0300" stop="20261225104500 -0300" channel="RadarTV">
+  <programme start="20261225100000 -0300" stop="20261225104500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Rural</title>
+    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
+  </programme>
+  <programme start="20261225104500 -0300" stop="20261225111500 -0300" channel="RadarTV">
     <title lang="pt">Bom Dia Região</title>
     <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
   </programme>
-  <programme start="20261225104500 -0300" stop="20261225113000 -0300" channel="RadarTV">
-    <title lang="pt">Bom Dia Região</title>
-    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
-  </programme>
-  <programme start="20261225113000 -0300" stop="20261225120000 -0300" channel="RadarTV">
+  <programme start="20261225111500 -0300" stop="20261225121500 -0300" channel="RadarTV">
     <title lang="pt">Radar Notícias 1ª Edição</title>
     <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
   </programme>
-  <programme start="20261225120000 -0300" stop="20261225130000 -0300" channel="RadarTV">
+  <programme start="20261225121500 -0300" stop="20261225130000 -0300" channel="RadarTV">
     <title lang="pt">Debate Aberto</title>
     <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
   </programme>
-  <programme start="20261225130000 -0300" stop="20261225140000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 1ª Edição</title>
-    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
+  <programme start="20261225130000 -0300" stop="20261225133000 -0300" channel="RadarTV">
+    <title lang="pt">Debate Aberto</title>
+    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
   </programme>
-  <programme start="20261225140000 -0300" stop="20261225150000 -0300" channel="RadarTV">
+  <programme start="20261225133000 -0300" stop="20261225141500 -0300" channel="RadarTV">
+    <title lang="pt">Debate Aberto</title>
+    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
+  </programme>
+  <programme start="20261225141500 -0300" stop="20261225151500 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
+  </programme>
+  <programme start="20261225151500 -0300" stop="20261225154500 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
+  </programme>
+  <programme start="20261225154500 -0300" stop="20261225163000 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
+  </programme>
+  <programme start="20261225163000 -0300" stop="20261225170000 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
+  </programme>
+  <programme start="20261225170000 -0300" stop="20261225183000 -0300" channel="RadarTV">
     <title lang="pt">Novela da Tarde</title>
     <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
   </programme>
-  <programme start="20261225150000 -0300" stop="20261225153000 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261225153000 -0300" stop="20261225160000 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261225160000 -0300" stop="20261225173000 -0300" channel="RadarTV">
-    <title lang="pt">Cinema na Tarde</title>
-    <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
-  </programme>
-  <programme start="20261225173000 -0300" stop="20261225181500 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261225181500 -0300" stop="20261225194500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 2ª Edição</title>
-    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
-  </programme>
-  <programme start="20261225194500 -0300" stop="20261225201500 -0300" channel="RadarTV">
+  <programme start="20261225183000 -0300" stop="20261225193000 -0300" channel="RadarTV">
     <title lang="pt">Novela das Oito</title>
     <desc lang="pt">A trama que prende a sua atenção.</desc>
   </programme>
-  <programme start="20261225201500 -0300" stop="20261225204500 -0300" channel="RadarTV">
+  <programme start="20261225193000 -0300" stop="20261225200000 -0300" channel="RadarTV">
     <title lang="pt">Radar Esportes</title>
     <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
   </programme>
-  <programme start="20261225204500 -0300" stop="20261225214500 -0300" channel="RadarTV">
+  <programme start="20261225200000 -0300" stop="20261225213000 -0300" channel="RadarTV">
     <title lang="pt">Radar Notícias 2ª Edição</title>
     <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
   </programme>
-  <programme start="20261225214500 -0300" stop="20261225224500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 2ª Edição</title>
-    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
+  <programme start="20261225213000 -0300" stop="20261225223000 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
   </programme>
-  <programme start="20261225224500 -0300" stop="20261225231500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  <programme start="20261225223000 -0300" stop="20261225230000 -0300" channel="RadarTV">
+    <title lang="pt">Super Tela</title>
+    <desc lang="pt">Os melhores filmes em alta definição.</desc>
   </programme>
-  <programme start="20261225231500 -0300" stop="20261226000000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  <programme start="20261225230000 -0300" stop="20261226000000 -0300" channel="RadarTV">
+    <title lang="pt">Super Tela</title>
+    <desc lang="pt">Os melhores filmes em alta definição.</desc>
   </programme>
-  <programme start="20261226000000 -0300" stop="20261226020000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261226020000 -0300" stop="20261226023000 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261226023000 -0300" stop="20261226033000 -0300" channel="RadarTV">
+  <programme start="20261226000000 -0300" stop="20261226003000 -0300" channel="RadarTV">
     <title lang="pt">Sessão Madrugada</title>
     <desc lang="pt">Filmes clássicos e produções independentes.</desc>
   </programme>
-  <programme start="20261226033000 -0300" stop="20261226040000 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
+  <programme start="20261226003000 -0300" stop="20261226020000 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
   </programme>
-  <programme start="20261226040000 -0300" stop="20261226050000 -0300" channel="RadarTV">
+  <programme start="20261226020000 -0300" stop="20261226033000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261226033000 -0300" stop="20261226050000 -0300" channel="RadarTV">
     <title lang="pt">Radar Night</title>
     <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
   </programme>
   <programme start="20261226050000 -0300" stop="20261226054500 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
   </programme>
-  <programme start="20261226054500 -0300" stop="20261226063000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  <programme start="20261226054500 -0300" stop="20261226074500 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
   </programme>
-  <programme start="20261226063000 -0300" stop="20261226070000 -0300" channel="RadarTV">
-    <title lang="pt">Desenhos Animados</title>
-    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
-  </programme>
-  <programme start="20261226070000 -0300" stop="20261226083000 -0300" channel="RadarTV">
+  <programme start="20261226074500 -0300" stop="20261226094500 -0300" channel="RadarTV">
     <title lang="pt">Manhã Show</title>
     <desc lang="pt">Variedades, culinária e entretenimento.</desc>
   </programme>
-  <programme start="20261226083000 -0300" stop="20261226090000 -0300" channel="RadarTV">
+  <programme start="20261226094500 -0300" stop="20261226103000 -0300" channel="RadarTV">
     <title lang="pt">Bom Dia Região</title>
     <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
   </programme>
-  <programme start="20261226090000 -0300" stop="20261226100000 -0300" channel="RadarTV">
+  <programme start="20261226103000 -0300" stop="20261226120000 -0300" channel="RadarTV">
     <title lang="pt">Radar Rural</title>
     <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
   </programme>
-  <programme start="20261226100000 -0300" stop="20261226110000 -0300" channel="RadarTV">
-    <title lang="pt">Manhã Show</title>
-    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
-  </programme>
-  <programme start="20261226110000 -0300" stop="20261226114500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 1ª Edição</title>
-    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
-  </programme>
-  <programme start="20261226114500 -0300" stop="20261226134500 -0300" channel="RadarTV">
+  <programme start="20261226120000 -0300" stop="20261226130000 -0300" channel="RadarTV">
     <title lang="pt">Debate Aberto</title>
     <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
   </programme>
-  <programme start="20261226134500 -0300" stop="20261226151500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esporte Regional</title>
-    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
+  <programme start="20261226130000 -0300" stop="20261226140000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 1ª Edição</title>
+    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
   </programme>
-  <programme start="20261226151500 -0300" stop="20261226160000 -0300" channel="RadarTV">
+  <programme start="20261226140000 -0300" stop="20261226144500 -0300" channel="RadarTV">
     <title lang="pt">Novela da Tarde</title>
     <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
   </programme>
-  <programme start="20261226160000 -0300" stop="20261226164500 -0300" channel="RadarTV">
+  <programme start="20261226144500 -0300" stop="20261226161500 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
+  </programme>
+  <programme start="20261226161500 -0300" stop="20261226164500 -0300" channel="RadarTV">
     <title lang="pt">Cinema na Tarde</title>
     <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
   </programme>
-  <programme start="20261226164500 -0300" stop="20261226171500 -0300" channel="RadarTV">
+  <programme start="20261226164500 -0300" stop="20261226174500 -0300" channel="RadarTV">
     <title lang="pt">Novela da Tarde</title>
     <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
   </programme>
-  <programme start="20261226171500 -0300" stop="20261226174500 -0300" channel="RadarTV">
-    <title lang="pt">Novela da Tarde</title>
-    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
-  </programme>
-  <programme start="20261226174500 -0300" stop="20261226183000 -0300" channel="RadarTV">
+  <programme start="20261226174500 -0300" stop="20261226181500 -0300" channel="RadarTV">
     <title lang="pt">Cinema na Tarde</title>
     <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
   </programme>
-  <programme start="20261226183000 -0300" stop="20261226191500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 2ª Edição</title>
-    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
-  </programme>
-  <programme start="20261226191500 -0300" stop="20261226204500 -0300" channel="RadarTV">
-    <title lang="pt">Novela das Oito</title>
-    <desc lang="pt">A trama que prende a sua atenção.</desc>
-  </programme>
-  <programme start="20261226204500 -0300" stop="20261226224500 -0300" channel="RadarTV">
-    <title lang="pt">Super Tela</title>
-    <desc lang="pt">Os melhores filmes em alta definição.</desc>
-  </programme>
-  <programme start="20261226224500 -0300" stop="20261226233000 -0300" channel="RadarTV">
+  <programme start="20261226181500 -0300" stop="20261226190000 -0300" channel="RadarTV">
     <title lang="pt">Radar Esportes</title>
     <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
   </programme>
-  <programme start="20261226233000 -0300" stop="20261227003000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 2ª Edição</title>
-    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
+  <programme start="20261226190000 -0300" stop="20261226210000 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
+  </programme>
+  <programme start="20261226210000 -0300" stop="20261226230000 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
+  </programme>
+  <programme start="20261226230000 -0300" stop="20261227003000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esportes</title>
+    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
   </programme>
   <programme start="20261227003000 -0300" stop="20261227010000 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261227010000 -0300" stop="20261227030000 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261227030000 -0300" stop="20261227034500 -0300" channel="RadarTV">
     <title lang="pt">Radar Night</title>
     <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
   </programme>
-  <programme start="20261227034500 -0300" stop="20261227044500 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261227044500 -0300" stop="20261227061500 -0300" channel="RadarTV">
+  <programme start="20261227010000 -0300" stop="20261227013000 -0300" channel="RadarTV">
     <title lang="pt">Igreja no Ar</title>
     <desc lang="pt">Momento de fé e reflexão.</desc>
   </programme>
-  <programme start="20261227061500 -0300" stop="20261227074500 -0300" channel="RadarTV">
-    <title lang="pt">Bom Dia Região</title>
-    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
+  <programme start="20261227013000 -0300" stop="20261227023000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261227023000 -0300" stop="20261227031500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261227031500 -0300" stop="20261227041500 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261227041500 -0300" stop="20261227061500 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261227061500 -0300" stop="20261227071500 -0300" channel="RadarTV">
+    <title lang="pt">Desenhos Animados</title>
+    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
+  </programme>
+  <programme start="20261227071500 -0300" stop="20261227074500 -0300" channel="RadarTV">
+    <title lang="pt">Desenhos Animados</title>
+    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
   </programme>
   <programme start="20261227074500 -0300" stop="20261227083000 -0300" channel="RadarTV">
     <title lang="pt">Manhã Show</title>
     <desc lang="pt">Variedades, culinária e entretenimento.</desc>
   </programme>
-  <programme start="20261227083000 -0300" stop="20261227090000 -0300" channel="RadarTV">
+  <programme start="20261227083000 -0300" stop="20261227100000 -0300" channel="RadarTV">
     <title lang="pt">Manhã Show</title>
     <desc lang="pt">Variedades, culinária e entretenimento.</desc>
   </programme>
-  <programme start="20261227090000 -0300" stop="20261227093000 -0300" channel="RadarTV">
-    <title lang="pt">Desenhos Animados</title>
-    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
+  <programme start="20261227100000 -0300" stop="20261227103000 -0300" channel="RadarTV">
+    <title lang="pt">Manhã Show</title>
+    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
   </programme>
-  <programme start="20261227093000 -0300" stop="20261227101500 -0300" channel="RadarTV">
+  <programme start="20261227103000 -0300" stop="20261227120000 -0300" channel="RadarTV">
     <title lang="pt">Bom Dia Região</title>
     <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
   </programme>
-  <programme start="20261227101500 -0300" stop="20261227114500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Rural</title>
-    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
-  </programme>
-  <programme start="20261227114500 -0300" stop="20261227121500 -0300" channel="RadarTV">
+  <programme start="20261227120000 -0300" stop="20261227133000 -0300" channel="RadarTV">
     <title lang="pt">Radar Esporte Regional</title>
     <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
   </programme>
-  <programme start="20261227121500 -0300" stop="20261227134500 -0300" channel="RadarTV">
-    <title lang="pt">Debate Aberto</title>
-    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
+  <programme start="20261227133000 -0300" stop="20261227150000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esporte Regional</title>
+    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
   </programme>
-  <programme start="20261227134500 -0300" stop="20261227151500 -0300" channel="RadarTV">
-    <title lang="pt">Debate Aberto</title>
-    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
-  </programme>
-  <programme start="20261227151500 -0300" stop="20261227161500 -0300" channel="RadarTV">
-    <title lang="pt">Novela da Tarde</title>
-    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
-  </programme>
-  <programme start="20261227161500 -0300" stop="20261227181500 -0300" channel="RadarTV">
+  <programme start="20261227150000 -0300" stop="20261227170000 -0300" channel="RadarTV">
     <title lang="pt">Tarde Total</title>
     <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
   </programme>
-  <programme start="20261227181500 -0300" stop="20261227194500 -0300" channel="RadarTV">
+  <programme start="20261227170000 -0300" stop="20261227173000 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
+  </programme>
+  <programme start="20261227173000 -0300" stop="20261227180000 -0300" channel="RadarTV">
+    <title lang="pt">Cinema na Tarde</title>
+    <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
+  </programme>
+  <programme start="20261227180000 -0300" stop="20261227193000 -0300" channel="RadarTV">
     <title lang="pt">Radar Notícias 2ª Edição</title>
     <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
   </programme>
-  <programme start="20261227194500 -0300" stop="20261227204500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  <programme start="20261227193000 -0300" stop="20261227203000 -0300" channel="RadarTV">
+    <title lang="pt">Super Tela</title>
+    <desc lang="pt">Os melhores filmes em alta definição.</desc>
   </programme>
-  <programme start="20261227204500 -0300" stop="20261227213000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  <programme start="20261227203000 -0300" stop="20261227213000 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
   </programme>
-  <programme start="20261227213000 -0300" stop="20261227220000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  <programme start="20261227213000 -0300" stop="20261227221500 -0300" channel="RadarTV">
+    <title lang="pt">Super Tela</title>
+    <desc lang="pt">Os melhores filmes em alta definição.</desc>
   </programme>
-  <programme start="20261227220000 -0300" stop="20261227223000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
-  </programme>
-  <programme start="20261227223000 -0300" stop="20261227230000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Esportes</title>
-    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  <programme start="20261227221500 -0300" stop="20261227230000 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
   </programme>
   <programme start="20261227230000 -0300" stop="20261227233000 -0300" channel="RadarTV">
-    <title lang="pt">Super Tela</title>
-    <desc lang="pt">Os melhores filmes em alta definição.</desc>
-  </programme>
-  <programme start="20261227233000 -0300" stop="20261228010000 -0300" channel="RadarTV">
     <title lang="pt">Radar Notícias 2ª Edição</title>
     <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
   </programme>
-  <programme start="20261228010000 -0300" stop="20261228014500 -0300" channel="RadarTV">
+  <programme start="20261227233000 -0300" stop="20261228000000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 2ª Edição</title>
+    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
+  </programme>
+  <programme start="20261228000000 -0300" stop="20261228013000 -0300" channel="RadarTV">
     <title lang="pt">Sessão Madrugada</title>
     <desc lang="pt">Filmes clássicos e produções independentes.</desc>
   </programme>
-  <programme start="20261228014500 -0300" stop="20261228034500 -0300" channel="RadarTV">
+  <programme start="20261228013000 -0300" stop="20261228021500 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261228021500 -0300" stop="20261228034500 -0300" channel="RadarTV">
     <title lang="pt">Igreja no Ar</title>
     <desc lang="pt">Momento de fé e reflexão.</desc>
   </programme>
-  <programme start="20261228034500 -0300" stop="20261228041500 -0300" channel="RadarTV">
+  <programme start="20261228034500 -0300" stop="20261228043000 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261228043000 -0300" stop="20261228050000 -0300" channel="RadarTV">
     <title lang="pt">Radar Night</title>
     <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
   </programme>
-  <programme start="20261228041500 -0300" stop="20261228054500 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261228054500 -0300" stop="20261228063000 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261228063000 -0300" stop="20261228073000 -0300" channel="RadarTV">
-    <title lang="pt">Manhã Show</title>
-    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
-  </programme>
-  <programme start="20261228073000 -0300" stop="20261228080000 -0300" channel="RadarTV">
-    <title lang="pt">Bom Dia Região</title>
-    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
-  </programme>
-  <programme start="20261228080000 -0300" stop="20261228090000 -0300" channel="RadarTV">
-    <title lang="pt">Manhã Show</title>
-    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
-  </programme>
-  <programme start="20261228090000 -0300" stop="20261228100000 -0300" channel="RadarTV">
-    <title lang="pt">Manhã Show</title>
-    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
-  </programme>
-  <programme start="20261228100000 -0300" stop="20261228104500 -0300" channel="RadarTV">
-    <title lang="pt">Bom Dia Região</title>
-    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
-  </programme>
-  <programme start="20261228104500 -0300" stop="20261228124500 -0300" channel="RadarTV">
-    <title lang="pt">Desenhos Animados</title>
-    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
-  </programme>
-  <programme start="20261228124500 -0300" stop="20261228141500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 1ª Edição</title>
-    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
-  </programme>
-  <programme start="20261228141500 -0300" stop="20261228144500 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261228144500 -0300" stop="20261228151500 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261228151500 -0300" stop="20261228160000 -0300" channel="RadarTV">
-    <title lang="pt">Novela da Tarde</title>
-    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
-  </programme>
-  <programme start="20261228160000 -0300" stop="20261228170000 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261228170000 -0300" stop="20261228190000 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261228190000 -0300" stop="20261228200000 -0300" channel="RadarTV">
-    <title lang="pt">Super Tela</title>
-    <desc lang="pt">Os melhores filmes em alta definição.</desc>
-  </programme>
-  <programme start="20261228200000 -0300" stop="20261228204500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 2ª Edição</title>
-    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
-  </programme>
-  <programme start="20261228204500 -0300" stop="20261228224500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 2ª Edição</title>
-    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
-  </programme>
-  <programme start="20261228224500 -0300" stop="20261229004500 -0300" channel="RadarTV">
-    <title lang="pt">Novela das Oito</title>
-    <desc lang="pt">A trama que prende a sua atenção.</desc>
-  </programme>
-  <programme start="20261229004500 -0300" stop="20261229024500 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261229024500 -0300" stop="20261229033000 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261229033000 -0300" stop="20261229050000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261229050000 -0300" stop="20261229060000 -0300" channel="RadarTV">
+  <programme start="20261228050000 -0300" stop="20261228063000 -0300" channel="RadarTV">
     <title lang="pt">Sessão Madrugada</title>
     <desc lang="pt">Filmes clássicos e produções independentes.</desc>
   </programme>
-  <programme start="20261229060000 -0300" stop="20261229070000 -0300" channel="RadarTV">
+  <programme start="20261228063000 -0300" stop="20261228083000 -0300" channel="RadarTV">
     <title lang="pt">Bom Dia Região</title>
     <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
   </programme>
-  <programme start="20261229070000 -0300" stop="20261229080000 -0300" channel="RadarTV">
+  <programme start="20261228083000 -0300" stop="20261228103000 -0300" channel="RadarTV">
+    <title lang="pt">Desenhos Animados</title>
+    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
+  </programme>
+  <programme start="20261228103000 -0300" stop="20261228111500 -0300" channel="RadarTV">
     <title lang="pt">Bom Dia Região</title>
     <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
   </programme>
-  <programme start="20261229080000 -0300" stop="20261229093000 -0300" channel="RadarTV">
-    <title lang="pt">Desenhos Animados</title>
-    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
-  </programme>
-  <programme start="20261229093000 -0300" stop="20261229101500 -0300" channel="RadarTV">
-    <title lang="pt">Desenhos Animados</title>
-    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
-  </programme>
-  <programme start="20261229101500 -0300" stop="20261229121500 -0300" channel="RadarTV">
-    <title lang="pt">Desenhos Animados</title>
-    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
-  </programme>
-  <programme start="20261229121500 -0300" stop="20261229141500 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 1ª Edição</title>
-    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
-  </programme>
-  <programme start="20261229141500 -0300" stop="20261229151500 -0300" channel="RadarTV">
-    <title lang="pt">Cinema na Tarde</title>
-    <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
-  </programme>
-  <programme start="20261229151500 -0300" stop="20261229164500 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261229164500 -0300" stop="20261229184500 -0300" channel="RadarTV">
-    <title lang="pt">Tarde Total</title>
-    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
-  </programme>
-  <programme start="20261229184500 -0300" stop="20261229193000 -0300" channel="RadarTV">
-    <title lang="pt">Super Tela</title>
-    <desc lang="pt">Os melhores filmes em alta definição.</desc>
-  </programme>
-  <programme start="20261229193000 -0300" stop="20261229213000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 2ª Edição</title>
-    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
-  </programme>
-  <programme start="20261229213000 -0300" stop="20261229233000 -0300" channel="RadarTV">
-    <title lang="pt">Super Tela</title>
-    <desc lang="pt">Os melhores filmes em alta definição.</desc>
-  </programme>
-  <programme start="20261229233000 -0300" stop="20261230010000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 2ª Edição</title>
-    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
-  </programme>
-  <programme start="20261230010000 -0300" stop="20261230020000 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261230020000 -0300" stop="20261230023000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261230023000 -0300" stop="20261230033000 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261230033000 -0300" stop="20261230043000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Night</title>
-    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
-  </programme>
-  <programme start="20261230043000 -0300" stop="20261230060000 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261230060000 -0300" stop="20261230073000 -0300" channel="RadarTV">
-    <title lang="pt">Bom Dia Região</title>
-    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
-  </programme>
-  <programme start="20261230073000 -0300" stop="20261230081500 -0300" channel="RadarTV">
-    <title lang="pt">Manhã Show</title>
-    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
-  </programme>
-  <programme start="20261230081500 -0300" stop="20261230090000 -0300" channel="RadarTV">
-    <title lang="pt">Manhã Show</title>
-    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
-  </programme>
-  <programme start="20261230090000 -0300" stop="20261230103000 -0300" channel="RadarTV">
-    <title lang="pt">Manhã Show</title>
-    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
-  </programme>
-  <programme start="20261230103000 -0300" stop="20261230110000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Rural</title>
-    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
-  </programme>
-  <programme start="20261230110000 -0300" stop="20261230113000 -0300" channel="RadarTV">
-    <title lang="pt">Debate Aberto</title>
-    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
-  </programme>
-  <programme start="20261230113000 -0300" stop="20261230123000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 1ª Edição</title>
-    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
-  </programme>
-  <programme start="20261230123000 -0300" stop="20261230140000 -0300" channel="RadarTV">
+  <programme start="20261228111500 -0300" stop="20261228131500 -0300" channel="RadarTV">
     <title lang="pt">Radar Esporte Regional</title>
     <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
   </programme>
-  <programme start="20261230140000 -0300" stop="20261230160000 -0300" channel="RadarTV">
+  <programme start="20261228131500 -0300" stop="20261228144500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 1ª Edição</title>
+    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
+  </programme>
+  <programme start="20261228144500 -0300" stop="20261228154500 -0300" channel="RadarTV">
     <title lang="pt">Cinema na Tarde</title>
     <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
   </programme>
-  <programme start="20261230160000 -0300" stop="20261230163000 -0300" channel="RadarTV">
-    <title lang="pt">Cinema na Tarde</title>
-    <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
+  <programme start="20261228154500 -0300" stop="20261228161500 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
   </programme>
-  <programme start="20261230163000 -0300" stop="20261230170000 -0300" channel="RadarTV">
-    <title lang="pt">Cinema na Tarde</title>
-    <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
+  <programme start="20261228161500 -0300" stop="20261228181500 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
   </programme>
-  <programme start="20261230170000 -0300" stop="20261230183000 -0300" channel="RadarTV">
-    <title lang="pt">Novela da Tarde</title>
-    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
-  </programme>
-  <programme start="20261230183000 -0300" stop="20261230193000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 2ª Edição</title>
-    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
-  </programme>
-  <programme start="20261230193000 -0300" stop="20261230213000 -0300" channel="RadarTV">
-    <title lang="pt">Super Tela</title>
-    <desc lang="pt">Os melhores filmes em alta definição.</desc>
-  </programme>
-  <programme start="20261230213000 -0300" stop="20261230233000 -0300" channel="RadarTV">
+  <programme start="20261228181500 -0300" stop="20261228184500 -0300" channel="RadarTV">
     <title lang="pt">Novela das Oito</title>
     <desc lang="pt">A trama que prende a sua atenção.</desc>
   </programme>
-  <programme start="20261230233000 -0300" stop="20261231010000 -0300" channel="RadarTV">
-    <title lang="pt">Super Tela</title>
-    <desc lang="pt">Os melhores filmes em alta definição.</desc>
-  </programme>
-  <programme start="20261231010000 -0300" stop="20261231014500 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261231014500 -0300" stop="20261231024500 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261231024500 -0300" stop="20261231044500 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261231044500 -0300" stop="20261231051500 -0300" channel="RadarTV">
-    <title lang="pt">Igreja no Ar</title>
-    <desc lang="pt">Momento de fé e reflexão.</desc>
-  </programme>
-  <programme start="20261231051500 -0300" stop="20261231060000 -0300" channel="RadarTV">
-    <title lang="pt">Sessão Madrugada</title>
-    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
-  </programme>
-  <programme start="20261231060000 -0300" stop="20261231063000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Rural</title>
-    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
-  </programme>
-  <programme start="20261231063000 -0300" stop="20261231073000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Rural</title>
-    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
-  </programme>
-  <programme start="20261231073000 -0300" stop="20261231093000 -0300" channel="RadarTV">
-    <title lang="pt">Bom Dia Região</title>
-    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
-  </programme>
-  <programme start="20261231093000 -0300" stop="20261231103000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Rural</title>
-    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
-  </programme>
-  <programme start="20261231103000 -0300" stop="20261231111500 -0300" channel="RadarTV">
-    <title lang="pt">Desenhos Animados</title>
-    <desc lang="pt">Os melhores desenhos para a criançada.</desc>
-  </programme>
-  <programme start="20261231111500 -0300" stop="20261231120000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 1ª Edição</title>
-    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
-  </programme>
-  <programme start="20261231120000 -0300" stop="20261231133000 -0300" channel="RadarTV">
-    <title lang="pt">Radar Notícias 1ª Edição</title>
-    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
-  </programme>
-  <programme start="20261231133000 -0300" stop="20261231153000 -0300" channel="RadarTV">
-    <title lang="pt">Debate Aberto</title>
-    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
-  </programme>
-  <programme start="20261231153000 -0300" stop="20261231163000 -0300" channel="RadarTV">
-    <title lang="pt">Novela da Tarde</title>
-    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
-  </programme>
-  <programme start="20261231163000 -0300" stop="20261231173000 -0300" channel="RadarTV">
-    <title lang="pt">Cinema na Tarde</title>
-    <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
-  </programme>
-  <programme start="20261231173000 -0300" stop="20261231193000 -0300" channel="RadarTV">
-    <title lang="pt">Cinema na Tarde</title>
-    <desc lang="pt">Sucessos de bilheteria para toda a família.</desc>
-  </programme>
-  <programme start="20261231193000 -0300" stop="20261231200000 -0300" channel="RadarTV">
+  <programme start="20261228184500 -0300" stop="20261228204500 -0300" channel="RadarTV">
     <title lang="pt">Radar Esportes</title>
     <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
   </programme>
-  <programme start="20261231200000 -0300" stop="20261231220000 -0300" channel="RadarTV">
+  <programme start="20261228204500 -0300" stop="20261228221500 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
+  </programme>
+  <programme start="20261228221500 -0300" stop="20261228234500 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
+  </programme>
+  <programme start="20261228234500 -0300" stop="20261229011500 -0300" channel="RadarTV">
     <title lang="pt">Super Tela</title>
     <desc lang="pt">Os melhores filmes em alta definição.</desc>
   </programme>
-  <programme start="20261231220000 -0300" stop="20261231233000 -0300" channel="RadarTV">
+  <programme start="20261229011500 -0300" stop="20261229020000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261229020000 -0300" stop="20261229040000 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261229040000 -0300" stop="20261229044500 -0300" channel="RadarTV">
+    <title lang="pt">Igreja no Ar</title>
+    <desc lang="pt">Momento de fé e reflexão.</desc>
+  </programme>
+  <programme start="20261229044500 -0300" stop="20261229053000 -0300" channel="RadarTV">
+    <title lang="pt">Igreja no Ar</title>
+    <desc lang="pt">Momento de fé e reflexão.</desc>
+  </programme>
+  <programme start="20261229053000 -0300" stop="20261229073000 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261229073000 -0300" stop="20261229081500 -0300" channel="RadarTV">
+    <title lang="pt">Bom Dia Região</title>
+    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
+  </programme>
+  <programme start="20261229081500 -0300" stop="20261229101500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Rural</title>
+    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
+  </programme>
+  <programme start="20261229101500 -0300" stop="20261229111500 -0300" channel="RadarTV">
+    <title lang="pt">Bom Dia Região</title>
+    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
+  </programme>
+  <programme start="20261229111500 -0300" stop="20261229114500 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 1ª Edição</title>
+    <desc lang="pt">Informação ao vivo e cobertura dos principais fatos da região.</desc>
+  </programme>
+  <programme start="20261229114500 -0300" stop="20261229131500 -0300" channel="RadarTV">
+    <title lang="pt">Debate Aberto</title>
+    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
+  </programme>
+  <programme start="20261229131500 -0300" stop="20261229141500 -0300" channel="RadarTV">
+    <title lang="pt">Debate Aberto</title>
+    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
+  </programme>
+  <programme start="20261229141500 -0300" stop="20261229151500 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
+  </programme>
+  <programme start="20261229151500 -0300" stop="20261229164500 -0300" channel="RadarTV">
+    <title lang="pt">Novela da Tarde</title>
+    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
+  </programme>
+  <programme start="20261229164500 -0300" stop="20261229174500 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
+  </programme>
+  <programme start="20261229174500 -0300" stop="20261229184500 -0300" channel="RadarTV">
+    <title lang="pt">Novela da Tarde</title>
+    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
+  </programme>
+  <programme start="20261229184500 -0300" stop="20261229193000 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
+  </programme>
+  <programme start="20261229193000 -0300" stop="20261229210000 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
+  </programme>
+  <programme start="20261229210000 -0300" stop="20261229230000 -0300" channel="RadarTV">
+    <title lang="pt">Super Tela</title>
+    <desc lang="pt">Os melhores filmes em alta definição.</desc>
+  </programme>
+  <programme start="20261229230000 -0300" stop="20261230003000 -0300" channel="RadarTV">
     <title lang="pt">Radar Notícias 2ª Edição</title>
     <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
   </programme>
-  <programme start="20261231233000 -0300" stop="20261231235959 -0300" channel="RadarTV">
+  <programme start="20261230003000 -0300" stop="20261230010000 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261230010000 -0300" stop="20261230013000 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261230013000 -0300" stop="20261230030000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261230030000 -0300" stop="20261230040000 -0300" channel="RadarTV">
+    <title lang="pt">Igreja no Ar</title>
+    <desc lang="pt">Momento de fé e reflexão.</desc>
+  </programme>
+  <programme start="20261230040000 -0300" stop="20261230050000 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261230050000 -0300" stop="20261230060000 -0300" channel="RadarTV">
+    <title lang="pt">Igreja no Ar</title>
+    <desc lang="pt">Momento de fé e reflexão.</desc>
+  </programme>
+  <programme start="20261230060000 -0300" stop="20261230063000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Rural</title>
+    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
+  </programme>
+  <programme start="20261230063000 -0300" stop="20261230070000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Rural</title>
+    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
+  </programme>
+  <programme start="20261230070000 -0300" stop="20261230073000 -0300" channel="RadarTV">
+    <title lang="pt">Manhã Show</title>
+    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
+  </programme>
+  <programme start="20261230073000 -0300" stop="20261230093000 -0300" channel="RadarTV">
+    <title lang="pt">Bom Dia Região</title>
+    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
+  </programme>
+  <programme start="20261230093000 -0300" stop="20261230113000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Rural</title>
+    <desc lang="pt">O homem do campo e os destaques do agronegócio regional.</desc>
+  </programme>
+  <programme start="20261230113000 -0300" stop="20261230133000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esporte Regional</title>
+    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
+  </programme>
+  <programme start="20261230133000 -0300" stop="20261230141500 -0300" channel="RadarTV">
+    <title lang="pt">Debate Aberto</title>
+    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
+  </programme>
+  <programme start="20261230141500 -0300" stop="20261230151500 -0300" channel="RadarTV">
+    <title lang="pt">Novela da Tarde</title>
+    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
+  </programme>
+  <programme start="20261230151500 -0300" stop="20261230171500 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
+  </programme>
+  <programme start="20261230171500 -0300" stop="20261230181500 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
+  </programme>
+  <programme start="20261230181500 -0300" stop="20261230190000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 2ª Edição</title>
+    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
+  </programme>
+  <programme start="20261230190000 -0300" stop="20261230210000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 2ª Edição</title>
+    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
+  </programme>
+  <programme start="20261230210000 -0300" stop="20261230213000 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
+  </programme>
+  <programme start="20261230213000 -0300" stop="20261230223000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esportes</title>
+    <desc lang="pt">Tudo sobre o futebol e modalidades esportivas da região.</desc>
+  </programme>
+  <programme start="20261230223000 -0300" stop="20261231003000 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
+  </programme>
+  <programme start="20261231003000 -0300" stop="20261231011500 -0300" channel="RadarTV">
+    <title lang="pt">Igreja no Ar</title>
+    <desc lang="pt">Momento de fé e reflexão.</desc>
+  </programme>
+  <programme start="20261231011500 -0300" stop="20261231014500 -0300" channel="RadarTV">
+    <title lang="pt">Igreja no Ar</title>
+    <desc lang="pt">Momento de fé e reflexão.</desc>
+  </programme>
+  <programme start="20261231014500 -0300" stop="20261231024500 -0300" channel="RadarTV">
+    <title lang="pt">Igreja no Ar</title>
+    <desc lang="pt">Momento de fé e reflexão.</desc>
+  </programme>
+  <programme start="20261231024500 -0300" stop="20261231041500 -0300" channel="RadarTV">
+    <title lang="pt">Sessão Madrugada</title>
+    <desc lang="pt">Filmes clássicos e produções independentes.</desc>
+  </programme>
+  <programme start="20261231041500 -0300" stop="20261231050000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261231050000 -0300" stop="20261231053000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261231053000 -0300" stop="20261231070000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Night</title>
+    <desc lang="pt">Música, videoclipes e entrevistas exclusivas.</desc>
+  </programme>
+  <programme start="20261231070000 -0300" stop="20261231090000 -0300" channel="RadarTV">
+    <title lang="pt">Bom Dia Região</title>
+    <desc lang="pt">As primeiras notícias da manhã e previsão do tempo.</desc>
+  </programme>
+  <programme start="20261231090000 -0300" stop="20261231110000 -0300" channel="RadarTV">
+    <title lang="pt">Manhã Show</title>
+    <desc lang="pt">Variedades, culinária e entretenimento.</desc>
+  </programme>
+  <programme start="20261231110000 -0300" stop="20261231120000 -0300" channel="RadarTV">
+    <title lang="pt">Debate Aberto</title>
+    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
+  </programme>
+  <programme start="20261231120000 -0300" stop="20261231123000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Esporte Regional</title>
+    <desc lang="pt">Destaques esportivos de Muriaé e região.</desc>
+  </programme>
+  <programme start="20261231123000 -0300" stop="20261231143000 -0300" channel="RadarTV">
+    <title lang="pt">Debate Aberto</title>
+    <desc lang="pt">Opinião, entrevistas e temas da atualidade.</desc>
+  </programme>
+  <programme start="20261231143000 -0300" stop="20261231160000 -0300" channel="RadarTV">
+    <title lang="pt">Novela da Tarde</title>
+    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
+  </programme>
+  <programme start="20261231160000 -0300" stop="20261231163000 -0300" channel="RadarTV">
+    <title lang="pt">Novela da Tarde</title>
+    <desc lang="pt">Grandes clássicos e dramas imperdíveis.</desc>
+  </programme>
+  <programme start="20261231163000 -0300" stop="20261231180000 -0300" channel="RadarTV">
+    <title lang="pt">Tarde Total</title>
+    <desc lang="pt">Revista eletrônica com prestação de serviços e entretenimento.</desc>
+  </programme>
+  <programme start="20261231180000 -0300" stop="20261231183000 -0300" channel="RadarTV">
     <title lang="pt">Super Tela</title>
     <desc lang="pt">Os melhores filmes em alta definição.</desc>
+  </programme>
+  <programme start="20261231183000 -0300" stop="20261231200000 -0300" channel="RadarTV">
+    <title lang="pt">Radar Notícias 2ª Edição</title>
+    <desc lang="pt">O resumo completo dos fatos mais importantes do dia.</desc>
+  </programme>
+  <programme start="20261231200000 -0300" stop="20261231220000 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
+  </programme>
+  <programme start="20261231220000 -0300" stop="20261231233000 -0300" channel="RadarTV">
+    <title lang="pt">Super Tela</title>
+    <desc lang="pt">Os melhores filmes em alta definição.</desc>
+  </programme>
+  <programme start="20261231233000 -0300" stop="20261231235959 -0300" channel="RadarTV">
+    <title lang="pt">Novela das Oito</title>
+    <desc lang="pt">A trama que prende a sua atenção.</desc>
   </programme>
 </tv>
